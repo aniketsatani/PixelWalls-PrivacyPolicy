@@ -3,158 +3,232 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - PixelWall</title>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>Privacy Policy - PixelWalls</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    body {
-      font-family: 'Roboto', sans-serif;
-      background-color: #f0f2f5;
-      margin: 0;
-      padding: 0;
-      color: #333;
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --background: #f8fafc;
+      --surface: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --border-radius: 16px;
+      --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
     }
 
-    /* Header with full background color */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--background);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Modern Gradient Header */
     .header-section {
-      background-color: #1e88e5;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
       color: #fff;
       text-align: center;
-      padding: 60px 20px;
+      padding: 80px 20px 60px;
+      margin-bottom: -40px;
     }
 
     .header-section h1 {
-      font-size: 2.8em;
-      margin: 0;
+      font-size: 2.75rem;
       font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 10px;
+    }
+
+    .header-section p {
+      font-size: 1.1rem;
+      opacity: 0.9;
     }
 
     .container {
-      max-width: 900px;
-      margin: 30px auto;
-      padding: 0 20px;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+      position: relative;
+      z-index: 10;
     }
 
-    .intro {
-      background: #fff;
-      border-radius: 12px;
-      padding: 25px 30px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-      margin-bottom: 25px;
-      line-height: 1.7;
+    /* Card Styling */
+    .section-card {
+      background: var(--surface);
+      border-radius: var(--border-radius);
+      padding: 35px 40px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      border: 1px solid rgba(0,0,0,0.03);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .card {
-      background: #fff;
-      border-radius: 12px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-      padding: 25px 30px;
-      margin-bottom: 25px;
-      transition: transform 0.3s ease;
+    .section-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
     }
 
-    .card:hover {
-      transform: translateY(-5px);
+    .intro-card {
+      border-top: 4px solid var(--primary);
     }
 
     h2 {
-      color: #1e88e5;
-      margin-bottom: 15px;
+      color: var(--primary-dark);
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
     }
 
-    p, ul {
-      margin-bottom: 15px;
-      line-height: 1.7;
+    p {
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
     }
 
     ul {
-      padding-left: 20px;
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text-main);
     }
 
     a {
-      color: #1e88e5;
+      color: var(--primary);
       text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s ease;
     }
 
     a:hover {
+      color: var(--primary-dark);
       text-decoration: underline;
+    }
+
+    .highlight-box {
+      background-color: #eff6ff;
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 20px 0;
     }
 
     .footer {
       text-align: center;
-      margin-top: 30px;
-      font-size: 0.9em;
-      color: #666;
-      padding-bottom: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+      .header-section {
+        padding: 60px 15px 40px;
+      }
+      .header-section h1 {
+        font-size: 2.2rem;
+      }
+      .section-card {
+        padding: 25px 20px;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- Full background header -->
-  <div class="header-section">
+  <header class="header-section">
     <h1>Privacy Policy</h1>
-  </div>
+  </header>
 
-  <div class="container">
-    <div class="intro">
-      <p>Welcome to <strong>PixelWall - Fresh Wallpapers</strong> ("we", "our", "us"). Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our app available on the Google Play Store.</p>
-    </div>
+  <main class="container">
+    
+    <section class="section-card">
+      <p>Welcome to <strong>4K AI Wallpapers - PixelWalls</strong> ("we", "our", "us"). Your privacy is deeply important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application available on the Google Play Store.</p>
+    </section>
 
-    <div class="card">
+    <section class="section-card">
       <h2>Information We Collect</h2>
-      <p>PixelWall does not share your personal data with third parties. We may collect the following types of information:</p>
+      <p>PixelWalls prioritizes your privacy and does not share your personal data with third parties. We may collect the following types of information to provide and improve our services:</p>
       <ul>
-        <li><strong>Personal Information:</strong> Email address, first name, and last name (only if you provide).</li>
-        <li><strong>App Information & Performance:</strong> Non-identifiable data about app performance, device type, and usage to improve our app experience.</li>
+        <li><strong>Personal Information:</strong> Email address, first name, and last name (only if explicitly provided by you for support or account purposes).</li>
+        <li><strong>App Information & Performance:</strong> Non-identifiable data such as app crash reports, device type, operating system version, and general usage statistics to enhance app performance.</li>
       </ul>
-    </div>
+    </section>
 
-    <div class="card">
+    <section class="section-card">
+      <h2>In-App Purchases & Payments</h2>
+      <p>PixelWall offers premium features through in-app purchases. We want you to feel secure when upgrading your experience:</p>
+      <div class="highlight-box">
+        <p><strong>Secure Processing:</strong> All payment transactions are securely processed and handled directly by the app store provider (Google Play Billing). <strong>We do not collect, process, or store your credit card details, billing address, or financial information on our servers.</strong></p>
+      </div>
+      <p>We may receive anonymous purchase tokens, receipt data, or transaction IDs from Google to validate your purchases, manage subscriptions, unlock premium features, and assist you with restoring purchases in the future.</p>
+    </section>
+
+    <section class="section-card">
       <h2>How We Use Your Information</h2>
+      <p>The information we collect is strictly used for the following purposes:</p>
       <ul>
-        <li>Improve and maintain app performance.</li>
-        <li>Respond to your support requests.</li>
-        <li>Deliver app updates and notifications.</li>
+        <li>To provide, maintain, and improve app functionality and user experience.</li>
+        <li>To process and verify your in-app purchases seamlessly.</li>
+        <li>To respond to your customer support requests and feedback.</li>
+        <li>To deliver important app updates, security alerts, and notifications.</li>
       </ul>
-    </div>
+    </section>
 
-    <div class="card">
+    <section class="section-card">
       <h2>Data Security</h2>
-      <p>We implement reasonable security measures to protect your information. All data collected is encrypted in transit to prevent unauthorized access.</p>
-    </div>
+      <p>We implement industry-standard security measures to protect your information. All sensitive data, including communication regarding purchases, is encrypted in transit to prevent unauthorized access, alteration, or disclosure.</p>
+    </section>
 
-    <div class="card">
+    <section class="section-card">
       <h2>Third-Party Services</h2>
-      <p>Our app may contain links to third-party services. We are not responsible for the privacy practices of these third parties. Please review their privacy policies separately.</p>
-    </div>
+      <p>Our app relies on trusted third-party services (such as Google Play Services for billing and authentication). We are not responsible for the privacy practices of these external providers. We encourage you to review their respective privacy policies to understand how they handle your data.</p>
+    </section>
 
-    <div class="card">
-      <h2>Your Rights</h2>
-      <p>You may request access to or deletion of your data by contacting us at:</p>
-      <p>Email: <a href="mailto:satanianiket888@gmail.com">satanianiket888@gmail.com</a></p>
-    </div>
-
-    <div class="card">
+    <section class="section-card">
       <h2>Children's Privacy</h2>
-      <p>PixelWall does not knowingly collect personal information from children under 13. If you believe a child has provided information to us, please contact us so we can delete it.</p>
-    </div>
+      <p>PixelWall does not knowingly collect personal information from children under the age of 13. If you are a parent or guardian and believe your child has provided us with personal data, please contact us immediately so we can take steps to remove that information from our systems.</p>
+    </section>
 
-    <div class="card">
-      <h2>Changes to This Privacy Policy</h2>
-      <p>We may update this Privacy Policy from time to time. Changes will be posted here with the effective date updated. Please review periodically.</p>
-    </div>
+    <section class="section-card">
+      <h2>Your Rights</h2>
+      <p>You have the right to request access to the data we hold about you or request its complete deletion. To exercise these rights, please reach out to us using the contact information below.</p>
+    </section>
 
-    <div class="card">
+    <section class="section-card">
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy periodically to reflect changes in our practices or for other operational, legal, or regulatory reasons. Changes will be posted on this page, and the "Last Updated" date at the top will be revised accordingly.</p>
+    </section>
+
+    <section class="section-card">
       <h2>Contact Us</h2>
-      <p>If you have any questions about this Privacy Policy, please contact us:</p>
-      <p>Email: <a href="mailto:satanianiket888@gmail.com">satanianiket888@gmail.com</a></p>
-    </div>
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your in-app purchases, please don't hesitate to contact us:</p>
+      <p><strong>Email:</strong> <a href="mailto:satanianiket888@gmail.com">satanianiket888@gmail.com</a></p>
+    </section>
 
-    <div class="footer">
-      &copy; 2026 PixelWall. All rights reserved.
-    </div>
-  </div>
+    <footer class="footer">
+      &copy; 2026 4K AI Wallpapers - PixelWalls. All rights reserved.
+    </footer>
+
+  </main>
 
 </body>
 </html>
-
